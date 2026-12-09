@@ -322,6 +322,7 @@ def mini_html(p, minutes, fat_pen):
 
 @st.dialog("How this was built", width="large")
 def methodology_dialog():
+    st.caption("Full write-up: [preprint on Zenodo](https://doi.org/10.5281/zenodo.25021079)")
     st.markdown("#### 1. Turning play-by-play into on-court lineups")
     st.markdown(
         """
