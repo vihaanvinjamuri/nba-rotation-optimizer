@@ -4,6 +4,8 @@ New York Knicks, 2024-25 and 2025-26. A data pipeline and Streamlit app that rec
 
 **Live app:** https://nba-rotation-optimizer.streamlit.app
 
+**Preprint:** Vinjamuri, V. (2026). A Fatigue-Adjusted Rotation Optimizer for NBA Minutes Allocation. Zenodo. https://doi.org/10.5281/zenodo.25021079
+
 ## What it does
 
 **The season, as it happened.** Twelve story cards, opening night through the NBA Cup and the championship, every score and stat checked against basketball-reference box scores and AP/NBA.com coverage.
